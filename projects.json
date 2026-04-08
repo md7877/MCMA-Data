@@ -1,0 +1,11 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Test Project",
+      "category": "digital-products",
+      "status": "active",
+      "created": "2026-04-08"
+    }
+  ]
+}
